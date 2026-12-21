@@ -1,7 +1,10 @@
 # ESPForge
-$${\color{red}\Huge\textsf{Please Note:}}$$ 
-$${\color{red}\Huge\textsf{ESPHome Device Builder now does pretty much the same thing as this project}}$$  
-$${\color{red}\Huge\textsf{so this repo will no longer be maintained}}$$ 
+
+> [!NOTE]
+> ESPForge is no longer actively developed. ESPHome's own Device Builder now does most of what
+> ESPForge does, so try that first. The [web version](https://mo3he.github.io/ESPForge/) stays
+> online and still gets automatic dependency and security updates, but no new features or bug
+> fixes are planned.
 
 Visual, browser-based configuration tool for [ESPHome](https://esphome.io/). Pick a board, add components, configure settings -- get a ready-to-flash YAML file. No YAML knowledge required.  
 
