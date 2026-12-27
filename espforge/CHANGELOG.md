@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.9
+
+- Updated libraries, including security fixes in the YAML library (`js-yaml` 4.3.3): a specially made YAML file could make the page very slow when it was imported
+- No new features in this version; everything works as before
+
 ## 0.1.8
 
 - Added **CYD 3.5" boards** (`ESP32-3248S035R` and `ESP32-3248S035C`) — the 3.5" 480×320 ST7796 siblings of the existing Cheap Yellow Display boards. The **R** variant uses XPT2046 resistive touch sharing the display SPI bus; the **C** variant uses GT911 capacitive touch on I²C. Both include the RGB LED and LDR as default components (closes #5)
