@@ -1,10 +1,11 @@
 # ESPForge
 
 > [!NOTE]
-> ESPForge works and stays available, on the [web](https://mo3he.github.io/ESPForge/) and as a
-> Home Assistant app, and it keeps getting library and security updates. It is a quick way to
-> build an ESPHome configuration in the browser, with nothing to install. No new features are
-> planned; for more, also have a look at ESPHome's own Device Builder.
+> ESPForge is no longer actively developed, because ESPHome's own Device Builder now does most of
+> what it does. ESPForge still works and is still useful: a quick way to build an ESPHome
+> configuration in the browser, with nothing to install. The
+> [web version](https://mo3he.github.io/ESPForge/) and the Home Assistant app stay available and
+> keep getting library and security updates, but no new features are planned.
 
 Visual, browser-based configuration tool for [ESPHome](https://esphome.io/). Pick a board, add components, configure settings -- get a ready-to-flash YAML file. No YAML knowledge required.  
 
